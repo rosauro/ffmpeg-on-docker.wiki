@@ -9,4 +9,4 @@
 
 ## Ejemplo de uso para convertir mp4 en webm usando el script mp4_to_webm.sh:
 
-`docker run -v c:/tmp:/data ffmpeg mp4_to_webm.sh abeja.mp4 abeja.webm`
+`docker run -v c:/tmp:/data ffmpeg mp4_to_webm.sh input.mp4 output.webm`
