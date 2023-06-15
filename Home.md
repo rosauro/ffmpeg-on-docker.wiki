@@ -9,6 +9,7 @@
 
 ## Example of usage in Windows:
 
-input: c:\tmp\input.mp4
-output: c:\tmp\output.web
+_input_ : c:\tmp\input.mp4<br>
+_output_: c:\tmp\output.web<br>
+
 `docker run -v c:/tmp:/data ffmpeg mp4_to_webm.sh input.mp4 output.webm`
