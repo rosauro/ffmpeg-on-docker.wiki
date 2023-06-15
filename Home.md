@@ -7,6 +7,6 @@
 ## Run ffmpeg command
 `docker run -v ruta/absoluta/videos:/data ffmpeg convert.sh input.mp4 output.webm`
 
-## Example of usage to convert mp4 to webm using the script mp4_to_webm.sh:
+## Example of usage in Windows:
 
 `docker run -v c:/tmp:/data ffmpeg mp4_to_webm.sh input.mp4 output.webm`
